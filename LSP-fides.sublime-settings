@@ -1,0 +1,16 @@
+{
+	// Fides in Sublime Text with the LSP package.
+	//
+	// 1. Install the `fid` compiler: https://github.com/pledgeandgrow/fid
+	// 2. Install the "LSP" package via Package Control.
+	// 3. Merge the "clients" object below into
+	//    Preferences > Package Settings > LSP > Settings.
+	"clients": {
+		"fid": {
+			"enabled": true,
+			"command": ["fid", "lsp"],
+			"selector": "source.fides",
+			"file_patterns": ["*.fd"]
+		}
+	}
+}

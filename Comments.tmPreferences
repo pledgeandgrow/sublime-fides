@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Comments</string>
+	<key>scope</key>
+	<string>source.fides</string>
+	<key>shellVariables</key>
+	<dict>
+		<key>TM_COMMENT_START</key>
+		<string>// </string>
+		<key>TM_COMMENT_START_2</key>
+		<string>/* </string>
+		<key>TM_COMMENT_END_2</key>
+		<string> */</string>
+		<key>TM_COMMENT_DISABLE_INDENT</key>
+		<string>yes</string>
+	</dict>
+</dict>
+</plist>
